@@ -1,0 +1,22 @@
+<svg viewBox="0 0 440 260" xmlns="http://www.w3.org/2000/svg">
+<path fill="#fcfff1" d="M12 94q0-13 16-13q10-32 37-12q7 5 7 13q22-4 22 12zM365 62q0-13 16-13q10-34 39-10q5 5 5 11q18-2 19 12z"/>
+<path fill="#aee7ae" d="M0 260Q185 131 440 172V260"/>
+<path fill="#83d59d" d="M55 260Q224 226 440 116V260"/>
+<path fill="#56bb89" d="M140 260Q310 197 440 206V260"/>
+<ellipse cx="234" cy="231" rx="84" ry="8" fill="#228664" opacity=".52"/>
+<g stroke="#123f30" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<path fill="none" stroke-width="10" d="M198 163q-20 46-61 29m108-31q32 5 43 41M159 113q-32-6-52 27m192-33q28 13 43-15"/>
+<path fill="#fffef1" d="M144 181l-5 23-14-3q-12 21-21 10q-6-5 4-38q3-9 12-5l9 9zM270 202l24-12q25 2 24 16l-37 16z"/>
+<path fill="#ff945a" d="M139 180l-6 22-10 1q-8 19-21 10l11-48q13 0 17 13zM279 194l15-5q24-5 25 15l-40 16-7-13z"/>
+<path fill="#fff7db" d="M107 164l8 1-11 51-8-2zM277 216l43-17 3 8-43 17z"/>
+<path fill="#fffdeb" d="M114 137q8 25-4 22l-4-5q-18 21-23 5-8-19 18-28zM331 92q-8-20 1-19l7 9q6-29 20-16 14 12-7 33z"/>
+<g transform="rotate(9 225 118)"><path fill="#229c5a" d="M217 58Q162 66 159 16Q210 10 217 58M217 51Q230 0 279 14Q270 52 217 51"/>
+<path fill="#c5f458" d="M152 90Q159 49 208 48Q280 36 300 101Q315 162 265 181Q228 198 175 173Q131 152 152 90"/>
+<path fill="#97da39" stroke="none" d="M153 95Q148 157 218 173Q263 180 290 152Q265 207 176 171Q141 154 153 95"/>
+<path fill="#ff9053" d="M149 88Q202 57 294 78L301 97Q218 76 145 108z"/>
+<path stroke="#fff3bf" d="M149 97Q220 68 296 87"/>
+<g fill="#123f30" stroke="none"><ellipse cx="214" cy="116" rx="6" ry="11"/><ellipse cx="268" cy="114" rx="6" ry="11"/></g>
+<path fill="#123f30" d="M227 131q14 4 28-2-5 26-28 2"/>
+<path stroke="#ff9872" stroke-width="8" d="M193 131h10m71-3h9"/></g>
+<path fill="#ffd857" stroke-width="3" d="M116 40l5 14 13 5-13 4-5 14-5-14-13-4 13-5zM368 133l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+<path stroke="#27865c" stroke-width="3" d="M59 120h23m-44 16h28m271 51 3-9m4 10 6-6M62 235l-4-8m11 7 4-10"/></g></svg>
